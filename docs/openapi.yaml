@@ -1508,27 +1508,43 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
     Models.TaskSubmission.Education:
       type: object
       properties:
@@ -1585,24 +1601,38 @@ components:
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         addresses:
           type: array
           items:
@@ -1616,6 +1646,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1629,24 +1661,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           items:
@@ -1660,6 +1706,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1706,24 +1754,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           items:
@@ -1737,6 +1799,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1750,24 +1814,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           items:
@@ -1781,6 +1859,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1794,24 +1874,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           items:
@@ -1825,6 +1919,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1838,24 +1934,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           items:
@@ -1869,6 +1979,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1882,24 +1994,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           items:
@@ -1913,6 +2039,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
@@ -1926,24 +2054,38 @@ components:
         addresses:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         bank_accounts:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         educations:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         national_ids:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         passports:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         phone_numbers:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         visas:
           type: array
           prefixItems: []
+          minItems: 0
+          maxItems: 0
         work_experiences:
           type: array
           items:
@@ -1957,6 +2099,8 @@ components:
                 - type: string
                   enum:
                     - 698d75a9361fc034ace53660
+              minItems: 1
+              maxItems: 1
           required:
             - 694927bb4f1f89b0642be6fe
       allOf:
